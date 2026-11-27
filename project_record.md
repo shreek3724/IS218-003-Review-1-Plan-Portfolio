@@ -1,6 +1,15 @@
 # Project Record — IS218 Portfolio Plan
 
+## Integrated Portfolio
+
+The integrated portfolio build is complete.
+
+- [Live integrated portfolio](https://shreek3724.github.io/IS218IntegratedPortfolio/)
+- [Integrated portfolio source repository](https://github.com/shreek3724/IS218IntegratedPortfolio)
+
 ## Portfolio First Slice Issues & Links Record
+
+For the completed build, see [Integrated Portfolio](#integrated-portfolio).
 
 - [Portfolio First Slice Repo](https://github.com/shreek3724/IS218-Portfolio)
 - [Portfolio First Slice Website](https://shreek3724.github.io/IS218-Portfolio/)

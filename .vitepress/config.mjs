@@ -22,7 +22,9 @@ export default defineConfig({
       {
         text: 'Resources',
         items: [
-          { text: 'Project Record', link: '/project-record' }
+          { text: 'Project Record', link: '/project-record' },
+          { text: 'Live Integrated Portfolio', link: 'https://shreek3724.github.io/IS218IntegratedPortfolio/' },
+          { text: 'Integrated Portfolio Repository', link: 'https://github.com/shreek3724/IS218IntegratedPortfolio' }
         ]
       }
     ],
@@ -47,10 +49,13 @@ export default defineConfig({
             text: 'Project Record',
             link: '/project-record',
             items: [
+              { text: 'Integrated Portfolio', link: '/project-record#integrated-portfolio' },
               { text: 'Original Portfolio Planning', link: '/project-record#issues-links-record' },
               { text: 'Portfolio First Slice', link: '/project-record#portfolio-first-slice-issues-links-record' }
             ]
           },
+          { text: 'Live Integrated Portfolio', link: 'https://shreek3724.github.io/IS218IntegratedPortfolio/' },
+          { text: 'Integrated Portfolio Repository', link: 'https://github.com/shreek3724/IS218IntegratedPortfolio' },
           { text: 'Creative Game Planning, Research & Documentation', link: 'https://shreek3724.github.io/IS218-Review-1-Plan-Creative-Game/', target: '_blank', rel: 'noopener noreferrer' }
         ]
       }

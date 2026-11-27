@@ -13,15 +13,18 @@
   <p><strong>Brand Archetype:</strong> The Creator (Focus on original invention, and intuitive and user-centered design)</p>
 </div>
 
-<div class="status-badge">Step 0 — Initial deployment ready</div>
+<div class="status-badge">Integrated portfolio complete</div>
 
 <div class="planning-card">
   <p>This is the live documentation hub for IS218 career research, brand strategy, and user-story specifications.</p>
-  <p>Each step will capture a clear planning decision for an approachable, user-centered creative AI portfolio.</p>
+  <p>The four planning steps document the decisions behind the creative AI portfolio.</p>
 </div>
 
 ## Project progress
 
-The site foundation is in place. All four planning steps are documented and ready to guide the next portfolio-build phase.
+The integrated portfolio build is complete.
+
+- [Open the live integrated portfolio](https://shreek3724.github.io/IS218IntegratedPortfolio/)
+- [Browse the integrated portfolio source repository](https://github.com/shreek3724/IS218IntegratedPortfolio)
 
 [View the project record](/project-record)
