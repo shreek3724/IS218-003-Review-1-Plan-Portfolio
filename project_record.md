@@ -6,6 +6,7 @@ The integrated portfolio build is complete.
 
 - [Live integrated portfolio](https://shreek3724.github.io/IS218IntegratedPortfolio/)
 - [Integrated portfolio source repository](https://github.com/shreek3724/IS218IntegratedPortfolio)
+- [Issue #6: Improve keyboard navigation](https://github.com/shreek3724/IS218IntegratedPortfolio/issues/6) (closed). The issue called for Enter or the appropriate arrow key to advance to the next page or step where applicable, and for a **Back to Top** button that appears after scrolling and smoothly returns readers to the top.
 
 ## Decisions Made by Developer/Creator
 
