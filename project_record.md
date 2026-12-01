@@ -7,6 +7,20 @@ The integrated portfolio build is complete.
 - [Live integrated portfolio](https://shreek3724.github.io/IS218IntegratedPortfolio/)
 - [Integrated portfolio source repository](https://github.com/shreek3724/IS218IntegratedPortfolio)
 
+## Decisions Made by Developer/Creator
+
+- Chose **Creative AI Product Builder** as the target after discussing it with a peer and selected the **Approachable Creative Minimalist** visual direction.
+- Defined the target reviewer, portfolio promise, brand choices, and user stories. Decided to leave the résumé and LinkedIn off the planning site.
+- Directed navigation changes based on peer feedback and project needs, including adding **Home** above **Documentation**, moving the Creative Game link to **Resources**, and adding jump links for **Original Portfolio Planning** and **Portfolio First Slice**.
+- Decided which First Slice issues and links to track, when to announce the completed integrated build, and which live site and repository to link.
+
+## Decisions through AI Consulting
+
+- Helped turn the planning specifications into VitePress pages using comparison cards, a highlighted selection card, a homepage promise callout, and formatted acceptance checks.
+- Implemented the navigation and same-page links and verified that the website renders the project record directly from Markdown.
+- Proposed the completion badge, the Integrated Portfolio section, the pointer from First Slice, and links in Resources and the README. The developer approved the plan.
+- Helped troubleshoot the GitHub Pages workflow, verify builds, and publish approved updates.
+
 ## Portfolio First Slice Issues & Links Record
 
 For the completed build, see [Integrated Portfolio](#integrated-portfolio).
@@ -114,20 +128,25 @@ Direction A - Approachable Creative Minimalist: Selected because it reflects the
 
 ## Step 4 (Specification)
 
+The completion statuses below apply to the [integrated portfolio](https://shreek3724.github.io/IS218IntegratedPortfolio/).
+
 ### User Story 1: Interpreting Execution
+* **Completed**
 * **User Story:** As a Creative AI internship reviewer, I want to inspect prototypes to see design thinking of the creator in action.
 * **Acceptance Checks:**
-  * Case study section or card includes direct screenshots or evidence of a project or prototype, or a link to where it can be accessed.
-  * Items or projects show design thinking through the design of the final product.
+  * ☑ Case study section or card includes direct screenshots or evidence of a project or prototype, or a link to where it can be accessed.
+  * ☑ Items or projects show design thinking through the design of the final product.
 
 ### User Story 2: Accessing Professional Materials
+* **Completed**
 * **User Story:** As an internship reviewer, I want rapid access to professional credentials so I can evaluate background qualifications and initiate candidate outreach.
 * **Acceptance Checks:**
-  * Resume is easily accessible, and can be download or read on the website.
-  * Linkedin profile link is reachable easily within the website.
+  * ☑ Resume is easily accessible, and can be download or read on the website.
+  * ☑ Linkedin profile link is reachable easily within the website.
 
 ### User Story 3: Navigating & Comparing Visual Treatments
+* **Completed**
 * **User Story:** As an internship reviewer, I want to navigate an approachable, accessible UI so I can inspect project evidence and/or portfolio items easily.
 * **Acceptance Checks:**
-  * Site has clear navigation structure and makes it easy to find different projects, items and information of the candidate.
-  * Site is visually appealing, and inviting, as well as intuitive in use.
+  * ☑ Site has clear navigation structure and makes it easy to find different projects, items and information of the candidate.
+  * ☑ Site is visually appealing, and inviting, as well as intuitive in use.
